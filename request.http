@@ -1,0 +1,15 @@
+@baseUrl = http://localhost:3000
+
+### List all products
+GET {{baseUrl}}/products
+
+
+### Create a new product
+POST {{baseUrl}}/products 
+Content-Type: application/json
+
+{
+  "name": "New Product",
+  "description": "This is a new product",
+  "price": 19.99
+}
